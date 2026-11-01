@@ -35,7 +35,22 @@
         "@prettier/plugin-*",
         "prettier-plugin-*"
       ],
-      "groupName": "ESLint Plugins"
+      "groupName": "ESLint Plugins",
+      "groupSlug": "eslint"
+    },
+    {
+      "matchPackageNames": [
+        "@astrojs/*",
+        "*astro*"
+      ],
+      "groupName": "Astro Plugins",
+      "groupSlug": "astrojs"
+    },
+    {
+      "matchPackageNames": [
+        "satteri*"
+      ],
+      "groupName": "Satteri"
     }
   ]
 }
