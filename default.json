@@ -6,7 +6,8 @@
     ":preserveSemverRanges",
     "schedule:monthly",
     ":maintainLockFilesMonthly",
-    ":combinePatchMinorReleases"
+    ":combinePatchMinorReleases",
+    "security:minimumReleaseAgeNpm"
   ],
   "packageRules": [
     {
